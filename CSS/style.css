@@ -1,0 +1,518 @@
+/* =====================================
+   YARPUAL
+   ESTILO PRINCIPAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    color: #1f2937;
+    min-height: 100vh;
+    padding-bottom: 90px;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.topo {
+    background: #111827;
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.topo h1 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.topo p {
+    color: #d1d5db;
+    font-size: 14px;
+}
+
+/* =====================================
+   CONTEÚDO
+===================================== */
+
+.dashboard-principal {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* =====================================
+   SAUDAÇÃO
+===================================== */
+
+.saudacao {
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.saudacao h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.saudacao p {
+    color: #6b7280;
+}
+
+/* =====================================
+   TÍTULOS
+===================================== */
+
+.titulo-secao {
+    margin: 25px 0 15px;
+}
+
+.titulo-secao h2 {
+    font-size: 20px;
+}
+
+/* =====================================
+   CARDS DE RESUMO
+===================================== */
+
+.dashboard-resumo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.resumo-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease;
+}
+
+.resumo-card:hover {
+    transform: translateY(-3px);
+}
+
+.icone-resumo {
+    font-size: 28px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.resumo-card p {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.resumo-card strong {
+    font-size: 21px;
+    display: block;
+    color: #111827;
+}
+
+.saldo-card {
+    border-left: 5px solid #16a34a;
+}
+
+.patrimonio-card {
+    border-left: 5px solid #2563eb;
+}
+
+/* =====================================
+   RESUMO DO MÊS
+===================================== */
+
+.resumo-mes {
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.cabecalho-secao {
+    margin-bottom: 18px;
+}
+
+.cabecalho-secao h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.cabecalho-secao p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.mes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.mes-item {
+    background: #f9fafb;
+    padding: 18px;
+    border-radius: 14px;
+}
+
+.mes-item span {
+    display: block;
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.mes-item strong {
+    font-size: 17px;
+}
+
+/* =====================================
+   ORGANIZAÇÃO
+===================================== */
+
+.organizacao-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.informacao-card {
+    background: white;
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.informacao-icone {
+    font-size: 30px;
+}
+
+.informacao-card p {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.informacao-card strong {
+    font-size: 16px;
+}
+
+/* =====================================
+   MÓDULOS
+===================================== */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.10);
+}
+
+.card span {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    margin-bottom: 7px;
+}
+
+.card p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* =====================================
+   LEMBRETES
+===================================== */
+
+.lembretes {
+    background: white;
+    border-radius: 18px;
+    padding: 22px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.lembretes h2 {
+    margin-bottom: 15px;
+}
+
+.sem-dados {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* =====================================
+   BOTÃO IA
+===================================== */
+
+.botao-ia {
+    width: 100%;
+    border: none;
+    border-radius: 16px;
+    padding: 17px;
+    margin-top: 25px;
+    background: #111827;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.botao-ia:hover {
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   MENU INFERIOR
+===================================== */
+
+.menu-inferior {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 72px;
+    background: white;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    z-index: 1000;
+}
+
+.menu-inferior a {
+    text-decoration: none;
+    color: #374151;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    font-size: 21px;
+}
+
+.menu-inferior span {
+    font-size: 10px;
+}
+
+/* =====================================
+   CHAT
+===================================== */
+
+.chat-yarpual {
+    position: fixed;
+    right: 20px;
+    bottom: 85px;
+    width: 360px;
+    max-width: calc(100% - 40px);
+    height: 500px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.20);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 2000;
+}
+
+.chat-yarpual.ativo {
+    display: flex;
+}
+
+.chat-header {
+    background: #111827;
+    color: white;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header h2 {
+    font-size: 18px;
+}
+
+.chat-header button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.chat-mensagens {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px;
+    background: #f4f6f8;
+}
+
+.mensagem {
+    padding: 12px 14px;
+    border-radius: 14px;
+    margin-bottom: 10px;
+    max-width: 85%;
+    line-height: 1.5;
+    font-size: 14px;
+}
+
+.mensagem.yarpual {
+    background: white;
+    margin-right: auto;
+}
+
+.mensagem.usuario {
+    background: #111827;
+    color: white;
+    margin-left: auto;
+}
+
+.chat-input {
+    display: flex;
+    padding: 12px;
+    gap: 8px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.chat-input input {
+    flex: 1;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    padding: 12px;
+    outline: none;
+}
+
+.chat-input input:focus {
+    border-color: #111827;
+}
+
+.chat-input button {
+    width: 48px;
+    border: none;
+    border-radius: 12px;
+    background: #111827;
+    color: white;
+    cursor: pointer;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .organizacao-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .dashboard-principal {
+        padding: 15px;
+    }
+
+    .dashboard-resumo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .mes-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .resumo-card {
+        padding: 16px;
+    }
+
+    .resumo-card strong {
+        font-size: 17px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .menu-inferior {
+        gap: 20px;
+    }
+
+    .menu-inferior a {
+        font-size: 19px;
+    }
+
+    .chat-yarpual {
+        right: 10px;
+        bottom: 82px;
+        width: calc(100% - 20px);
+        height: 70vh;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .dashboard-resumo {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .mes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-inferior {
+        gap: 12px;
+    }
+
+    .menu-inferior span {
+        font-size: 9px;
+    }
+}

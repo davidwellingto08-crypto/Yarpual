@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarefas • Yarpual</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>✅ Tarefas</h1>
+        <p>Organize seu dia</p>
+    </header>
+
+    <main class="agenda">
+
+        <input
+            type="text"
+            id="tarefa"
+            placeholder="Digite uma tarefa"
+        >
+
+        <button id="adicionar">
+            Adicionar tarefa
+        </button>
+
+        <section>
+            <h2>Minhas tarefas</h2>
+
+            <div id="listaTarefas"></div>
+        </section>
+
+        <button onclick="window.location.href='index.html'">
+            ← Voltar
+        </button>
+
+    </main>
+
+    <script src="./js/tarefas.js"></script>
+
+</body>
+</html>

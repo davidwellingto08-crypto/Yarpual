@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Investimentos • Yarpual</title>
+
+    <link
+        rel="stylesheet"
+        href="./css/style.css"
+    >
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>📈 Investimentos</h1>
+
+        <p>Controle seu patrimônio</p>
+
+    </header>
+
+
+    <main class="agenda">
+
+
+        <!-- ============================= -->
+        <!-- RESUMO -->
+        <!-- ============================= -->
+
+        <section class="resumo-financeiro">
+
+            <h2>Total investido</h2>
+
+            <h3 id="totalInvestido">
+                R$ 0,00
+            </h3>
+
+            <p id="valorAtual">
+                Valor atual: R$ 0,00
+            </p>
+
+            <p id="resultadoInvestimentos">
+                Resultado: R$ 0,00
+            </p>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- NOVO INVESTIMENTO -->
+        <!-- ============================= -->
+
+        <section>
+
+            <h2>➕ Novo investimento</h2>
+
+
+            <input
+                type="text"
+                id="nomeInvestimento"
+                placeholder="Ex.: CDB Banco X"
+            >
+
+
+            <select id="tipoInvestimento">
+
+                <option value="CDB">
+                    CDB
+                </option>
+
+                <option value="Tesouro Direto">
+                    Tesouro Direto
+                </option>
+
+                <option value="Ações">
+                    Ações
+                </option>
+
+                <option value="FIIs">
+                    FIIs
+                </option>
+
+                <option value="Criptomoedas">
+                    Criptomoedas
+                </option>
+
+                <option value="Poupança">
+                    Poupança
+                </option>
+
+                <option value="Outros">
+                    Outros
+                </option>
+
+            </select>
+
+
+            <input
+                type="number"
+                id="valorInvestido"
+                placeholder="Valor investido"
+                step="0.01"
+            >
+
+
+            <input
+                type="number"
+                id="valorAtualInvestimento"
+                placeholder="Valor atual"
+                step="0.01"
+            >
+
+
+            <button id="adicionarInvestimento">
+
+                Adicionar investimento
+
+            </button>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- LISTA -->
+        <!-- ============================= -->
+
+        <section>
+
+            <h2>📊 Meus investimentos</h2>
+
+            <div id="listaInvestimentos"></div>
+
+        </section>
+
+
+        <!-- ============================= -->
+        <!-- VOLTAR -->
+        <!-- ============================= -->
+
+        <button
+            onclick="window.location.href='index.html'"
+        >
+
+            ← Voltar
+
+        </button>
+
+
+    </main>
+
+
+    <script src="./js/investimentos.js"></script>
+
+</body>
+
+</html>

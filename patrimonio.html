@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrimônio • Yarpual</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>🏦 Patrimônio</h1>
+  <p>Seu patrimônio total</p>
+</header>
+
+<main class="agenda">
+
+  <section class="resumo-financeiro">
+    <h2>Patrimônio Total</h2>
+    <h1 id="patrimonioTotal">R$ 0,00</h1>
+
+    <p id="saldoDisponivel">Saldo: R$ 0,00</p>
+    <p id="investido">Investido: R$ 0,00</p>
+  </section>
+
+  <section>
+    <h2>Meta</h2>
+
+    <input
+      type="number"
+      id="meta"
+      placeholder="100000"
+    >
+
+    <button id="salvarMeta">
+      Salvar Meta
+    </button>
+
+    <br><br>
+
+    <progress
+      id="barra"
+      value="0"
+      max="100"
+      style="width:100%"
+    ></progress>
+
+    <p id="percentual">0%</p>
+  </section>
+
+  <button onclick="window.location.href='index.html'">
+    ← Voltar
+  </button>
+
+</main>
+
+<script src="./js/patrimonio.js"></script>
+
+</body>
+</html>

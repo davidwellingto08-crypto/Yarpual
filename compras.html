@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Compras • Yarpual</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🛒 Compras</h1>
+        <p>Sua lista de compras</p>
+    </header>
+
+    <main class="agenda">
+
+        <section class="resumo-financeiro">
+
+            <h2>Lista de compras</h2>
+
+            <h3 id="totalItens">
+                0 itens
+            </h3>
+
+            <p id="itensComprados">
+                0 comprados
+            </p>
+
+        </section>
+
+
+        <section>
+
+            <h2>Adicionar produto</h2>
+
+            <input
+                type="text"
+                id="produto"
+                placeholder="Ex.: Arroz"
+            >
+
+            <input
+                type="number"
+                id="quantidade"
+                placeholder="Quantidade"
+                min="1"
+            >
+
+            <button id="adicionarProduto">
+                + Adicionar
+            </button>
+
+        </section>
+
+
+        <section>
+
+            <h2>🛍️ Minha lista</h2>
+
+            <div id="listaCompras"></div>
+
+        </section>
+
+
+        <button onclick="window.location.href='index.html'">
+            ← Voltar
+        </button>
+
+    </main>
+
+
+    <script src="./js/compras.js"></script>
+
+</body>
+
+</html>

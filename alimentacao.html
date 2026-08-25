@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alimentação • Yarpual</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍽️ Alimentação</h1>
+        <p>Controle suas calorias do dia</p>
+    </header>
+
+
+    <main class="agenda">
+
+        <!-- RESUMO -->
+        <section class="resumo-financeiro">
+
+            <h2>🔥 Meta diária</h2>
+
+            <h3 id="metaCalorias">
+                2.250 kcal
+            </h3>
+
+            <p id="caloriasConsumidas">
+                Consumidas: 0 kcal
+            </p>
+
+            <p id="caloriasRestantes">
+                Restantes: 2.250 kcal
+            </p>
+
+            <div class="barra-calorias">
+
+                <div
+                    id="progressoCalorias"
+                    class="progresso-calorias">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NOVA REFEIÇÃO -->
+        <section>
+
+            <h2>🍽️ Nova refeição</h2>
+
+            <input
+                type="text"
+                id="nomeRefeicao"
+                placeholder="Ex.: Almoço"
+            >
+
+
+            <h3>Adicionar alimento</h3>
+
+            <select id="alimento">
+
+                <option value="">
+                    Selecione um alimento
+                </option>
+
+                <option value="arroz">
+                    Arroz
+                </option>
+
+                <option value="feijao">
+                    Feijão
+                </option>
+
+                <option value="frango">
+                    Frango
+                </option>
+
+                <option value="carne">
+                    Carne bovina
+                </option>
+
+                <option value="ovo">
+                    Ovo
+                </option>
+
+                <option value="banana">
+                    Banana
+                </option>
+
+                <option value="aveia">
+                    Aveia
+                </option>
+
+                <option value="pao">
+                    Pão
+                </option>
+
+                <option value="brocolis">
+                    Brócolis
+                </option>
+
+                <option value="tomate">
+                    Tomate
+                </option>
+
+            </select>
+
+
+            <input
+                type="number"
+                id="quantidade"
+                placeholder="Quantidade em gramas"
+                min="1"
+            >
+
+
+            <button id="adicionarAlimento">
+                + Adicionar alimento
+            </button>
+
+
+            <hr>
+
+
+            <h3>🍫 Alimento fora da base</h3>
+
+            <input
+                type="text"
+                id="alimentoExtra"
+                placeholder="Ex.: Chocolate, sorvete..."
+            >
+
+            <input
+                type="number"
+                id="caloriasExtra"
+                placeholder="Calorias"
+                min="1"
+            >
+
+            <button id="adicionarExtra">
+                + Adicionar extra
+            </button>
+
+        </section>
+
+
+        <!-- REFEIÇÃO ATUAL -->
+        <section>
+
+            <h2>Refeição atual</h2>
+
+            <div id="refeicaoAtual"></div>
+
+            <h3 id="totalRefeicao">
+                Total: 0 kcal
+            </h3>
+
+            <button id="salvarRefeicao">
+                💾 Salvar refeição
+            </button>
+
+        </section>
+
+
+        <!-- REFEIÇÕES DO DIA -->
+        <section>
+
+            <h2>📋 Refeições do dia</h2>
+
+            <div id="listaRefeicoes"></div>
+
+        </section>
+
+
+        <button onclick="window.location.href='index.html'">
+            ← Voltar
+        </button>
+
+    </main>
+
+
+    <script src="./js/alimentacao.js"></script>
+
+</body>
+
+</html>

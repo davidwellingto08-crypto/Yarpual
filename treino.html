@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Treino • Yarpual</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🏋️ Treino</h1>
+        <p>Seu treino de hoje</p>
+    </header>
+
+    <main class="agenda">
+
+        <section class="resumo-financeiro">
+
+            <h2>Treino de hoje</h2>
+
+            <h3 id="nomeTreino">
+                UPPER A
+            </h3>
+
+            <p id="descricaoTreino">
+                Peito • Costas • Ombros • Braços
+            </p>
+
+        </section>
+
+
+        <section>
+
+            <h2>Novo exercício</h2>
+
+            <input
+                type="text"
+                id="exercicio"
+                placeholder="Ex.: Supino inclinado"
+            >
+
+            <input
+                type="number"
+                id="series"
+                placeholder="Séries"
+                min="1"
+            >
+
+            <input
+                type="number"
+                id="repeticoes"
+                placeholder="Repetições"
+                min="1"
+            >
+
+            <input
+                type="number"
+                id="carga"
+                placeholder="Carga (kg)"
+                step="0.5"
+                min="0"
+            >
+
+            <input
+                type="number"
+                id="rir"
+                placeholder="RIR"
+                min="0"
+                max="5"
+            >
+
+            <button id="adicionarExercicio">
+                Registrar exercício
+            </button>
+
+        </section>
+
+
+        <section>
+
+            <h2>Exercícios registrados</h2>
+
+            <div id="listaTreino"></div>
+
+        </section>
+
+
+        <button id="finalizarTreino">
+            ✅ Finalizar treino
+        </button>
+
+
+        <button onclick="window.location.href='index.html'">
+            ← Voltar
+        </button>
+
+    </main>
+
+
+    <script src="./js/treino.js"></script>
+
+</body>
+</html>

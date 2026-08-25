@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finanças • Yarpual</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- =====================================
+         CABEÇALHO
+    ====================================== -->
+
+    <header>
+
+        <h1>💰 Finanças</h1>
+
+        <p>Controle completo do seu dinheiro</p>
+
+    </header>
+
+
+    <main class="agenda">
+
+
+        <!-- =====================================
+             FILTRO DO PERÍODO
+        ====================================== -->
+
+        <section>
+
+            <h2>📅 Período financeiro</h2>
+
+            <select id="filtroMes">
+
+                <option value="todos">
+                    Todos os meses
+                </option>
+
+                <option value="1">Janeiro</option>
+                <option value="2">Fevereiro</option>
+                <option value="3">Março</option>
+                <option value="4">Abril</option>
+                <option value="5">Maio</option>
+                <option value="6">Junho</option>
+                <option value="7">Julho</option>
+                <option value="8">Agosto</option>
+                <option value="9">Setembro</option>
+                <option value="10">Outubro</option>
+                <option value="11">Novembro</option>
+                <option value="12">Dezembro</option>
+
+            </select>
+
+
+            <input
+                type="number"
+                id="filtroAno"
+                placeholder="Ano"
+                min="2000"
+                max="2100"
+            >
+
+
+            <select id="filtroTipo">
+
+                <option value="todos">
+                    Todos
+                </option>
+
+                <option value="entrada">
+                    Entradas
+                </option>
+
+                <option value="despesa">
+                    Despesas
+                </option>
+
+                <option value="investimento">
+                    Investimentos
+                </option>
+
+            </select>
+
+
+            <br>
+            <br>
+
+
+            <button id="filtrar">
+                🔎 Aplicar filtro
+            </button>
+
+
+            <button id="limparFiltro">
+                🔄 Limpar
+            </button>
+
+        </section>
+
+
+        <!-- =====================================
+             RESUMO FINANCEIRO
+        ====================================== -->
+
+        <section>
+
+            <h2>📊 Resumo financeiro</h2>
+
+
+            <div class="dashboard-resumo">
+
+
+                <!-- SALDO -->
+
+                <div class="resumo-card">
+
+                    <span>💵</span>
+
+                    <h3>
+                        Saldo disponível
+                    </h3>
+
+                    <strong id="saldo">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <!-- ENTRADAS -->
+
+                <div class="resumo-card">
+
+                    <span>🟢</span>
+
+                    <h3>
+                        Entradas
+                    </h3>
+
+                    <strong id="entradas">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <!-- DESPESAS -->
+
+                <div class="resumo-card">
+
+                    <span>🔴</span>
+
+                    <h3>
+                        Despesas
+                    </h3>
+
+                    <strong id="despesas">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <!-- INVESTIMENTOS -->
+
+                <div class="resumo-card">
+
+                    <span>📈</span>
+
+                    <h3>
+                        Investimentos
+                    </h3>
+
+                    <strong id="investimentos">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <!-- PATRIMÔNIO -->
+
+                <div class="resumo-card">
+
+                    <span>🏦</span>
+
+                    <h3>
+                        Patrimônio
+                    </h3>
+
+                    <strong id="patrimonio">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             INDICADORES
+        ====================================== -->
+
+        <section>
+
+            <h2>📌 Indicadores</h2>
+
+
+            <div class="dashboard-resumo">
+
+
+                <div class="resumo-card">
+
+                    <span>📊</span>
+
+                    <h3>
+                        Total de movimentações
+                    </h3>
+
+                    <strong id="totalMovimentacoes">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="resumo-card">
+
+                    <span>💳</span>
+
+                    <h3>
+                        Média das despesas
+                    </h3>
+
+                    <strong id="mediaDespesas">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <div class="resumo-card">
+
+                    <span>📉</span>
+
+                    <h3>
+                        Maior despesa
+                    </h3>
+
+                    <strong id="maiorDespesa">
+                        R$ 0,00
+                    </strong>
+
+                </div>
+
+
+                <div class="resumo-card">
+
+                    <span>💰</span>
+
+                    <h3>
+                        Taxa de economia
+                    </h3>
+
+                    <strong id="taxaEconomia">
+                        0%
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             RESUMO POR CATEGORIA
+        ====================================== -->
+
+        <section>
+
+            <h2>🏷️ Despesas por categoria</h2>
+
+            <div id="resumoCategorias">
+
+                <p>
+                    Nenhuma despesa registrada.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =====================================
+             NOVA MOVIMENTAÇÃO
+        ====================================== -->
+
+        <section>
+
+            <h2>➕ Nova movimentação</h2>
+
+
+            <input
+                type="text"
+                id="descricao"
+                placeholder="Ex.: Salário, mercado..."
+            >
+
+
+            <input
+                type="number"
+                id="valor"
+                placeholder="Valor"
+                step="0.01"
+                min="0"
+            >
+
+
+            <select id="tipo">
+
+                <option value="entrada">
+                    Entrada
+                </option>
+
+                <option value="despesa">
+                    Despesa
+                </option>
+
+                <option value="investimento">
+                    Investimento
+                </option>
+
+            </select>
+
+
+            <select id="categoria">
+
+                <option value="Salário">
+                    Salário
+                </option>
+
+                <option value="Renda extra">
+                    Renda extra
+                </option>
+
+                <option value="Despesa fixa">
+                    Despesa fixa
+                </option>
+
+                <option value="Despesa extra">
+                    Despesa extra
+                </option>
+
+                <option value="Investimento">
+                    Investimento
+                </option>
+
+                <option value="Alimentação">
+                    Alimentação
+                </option>
+
+                <option value="Mercado">
+                    Mercado
+                </option>
+
+                <option value="Transporte">
+                    Transporte
+                </option>
+
+                <option value="Moradia">
+                    Moradia
+                </option>
+
+                <option value="Lazer">
+                    Lazer
+                </option>
+
+                <option value="Saúde">
+                    Saúde
+                </option>
+
+                <option value="Outros">
+                    Outros
+                </option>
+
+            </select>
+
+
+            <select id="mes">
+
+                <option value="1">Janeiro</option>
+                <option value="2">Fevereiro</option>
+                <option value="3">Março</option>
+                <option value="4">Abril</option>
+                <option value="5">Maio</option>
+                <option value="6">Junho</option>
+                <option value="7">Julho</option>
+                <option value="8">Agosto</option>
+                <option value="9">Setembro</option>
+                <option value="10">Outubro</option>
+                <option value="11">Novembro</option>
+                <option value="12">Dezembro</option>
+
+            </select>
+
+
+            <input
+                type="number"
+                id="ano"
+                placeholder="Ano"
+                min="2000"
+                max="2100"
+            >
+
+
+            <button id="adicionar">
+                ➕ Adicionar movimentação
+            </button>
+
+        </section>
+
+
+        <!-- =====================================
+             HISTÓRICO
+        ====================================== -->
+
+        <section>
+
+            <h2>📋 Histórico financeiro</h2>
+
+            <div id="listaFinanceira"></div>
+
+        </section>
+
+
+        <!-- =====================================
+             VOLTAR
+        ====================================== -->
+
+        <button
+            onclick="window.location.href='index.html'"
+        >
+
+            ← Voltar
+
+        </button>
+
+
+    </main>
+
+
+    <!-- =====================================
+         JAVASCRIPT
+    ====================================== -->
+
+    <script src="./js/memoria.js"></script>
+
+    <script src="./js/financas.js"></script>
+
+</body>
+
+</html>
