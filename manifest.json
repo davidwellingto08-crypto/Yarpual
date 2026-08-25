@@ -2,7 +2,7 @@
   "name": "Yarpual - Assistente Pessoal",
   "short_name": "Yarpual",
   "description": "Sua assistente pessoal inteligente",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#111827",
