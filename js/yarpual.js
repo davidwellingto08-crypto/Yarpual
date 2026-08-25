@@ -1069,3 +1069,83 @@ document.addEventListener(
 console.log(
     "Yarpual IA local carregada com sucesso! 🤖🚀"
 );
+
+
+
+
+
+
+// =====================================
+// 🎙️ YARPUAL FASE 1 - RECONHECIMENTO DE VOZ
+// =====================================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const botaoVoz = document.getElementById("botaoVoz");
+    const campoMensagem = document.getElementById("mensagem");
+
+    if (!botaoVoz || !campoMensagem) return;
+
+    const SpeechRecognition =
+        window.SpeechRecognition ||
+        window.webkitSpeechRecognition;
+
+    if (!SpeechRecognition) {
+
+        botaoVoz.addEventListener("click", () => {
+            alert("Seu navegador não suporta reconhecimento de voz.");
+        });
+
+        return;
+    }
+
+    const reconhecimento = new SpeechRecognition();
+
+    reconhecimento.lang = "pt-BR";
+    reconhecimento.continuous = false;
+    reconhecimento.interimResults = false;
+
+    botaoVoz.addEventListener("click", () => {
+
+        try {
+            reconhecimento.start();
+            botaoVoz.textContent = "🔴";
+        } catch (e) {
+            console.log("Microfone já está ativo.");
+        }
+
+    });
+
+    reconhecimento.onresult = (e) => {
+
+        const texto = e.results[0][0].transcript;
+
+        campoMensagem.value = texto;
+
+        campoMensagem.focus();
+
+        console.log("🎙️ Você disse:", texto);
+
+    };
+
+    reconhecimento.onend = () => {
+
+        botaoVoz.textContent = "🎤";
+
+    };
+
+    reconhecimento.onerror = (e) => {
+
+        botaoVoz.textContent = "🎤";
+
+        if (e.error === "not-allowed") {
+
+            alert("Permita o uso do microfone para utilizar a Yarpual.");
+
+        }
+
+        console.error(e.error);
+
+    };
+
+});

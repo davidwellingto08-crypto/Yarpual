@@ -5,220 +5,132 @@
 
     <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ==============================
-         PWA
-    =============================== -->
+    <meta name="theme-color" content="#111827">
 
-    <meta
-        name="theme-color"
-        content="#111827"
-    >
+    <!-- PWA -->
+    <link rel="manifest" href="./manifest.json">
 
-    <link
-        rel="manifest"
-        href="./manifest.json"
-    >
+    <link rel="apple-touch-icon" href="./assets/icons/icon-192.png">
 
-    <!-- Ícone para instalação no celular -->
+    <link rel="icon" type="image/png" href="./assets/icons/icon-192.png">
 
-    <link
-        rel="apple-touch-icon"
-        href="./assets/icons/icon-192.png"
-    >
+    <title>Yarpual • Assistente Pessoal</title>
 
-    <!-- Ícone da aba do navegador -->
-
-    <link
-        rel="icon"
-        type="image/png"
-        href="./assets/icons/icon-192.png"
-    >
-
-
-    <title>Yarpual - Dashboard</title>
-
-
-    <!-- ==============================
-         CSS
-    =============================== -->
-
-    <link
-        rel="stylesheet"
-        href="./CSS/style.css"
-    >
+    <link rel="stylesheet" href="./CSS/style.css">
 
 </head>
 
-
 <body>
 
-
-    <!-- =====================================
+    <!-- ===========================
          CABEÇALHO
-    ====================================== -->
+    ============================ -->
 
     <header class="topo">
 
         <div>
 
-            <h1>
-                Yarpual
-            </h1>
+            <h1>Yarpual</h1>
 
-            <p>
-                Sua assistente pessoal
-            </p>
+            <p>Sua assistente pessoal inteligente</p>
 
         </div>
 
     </header>
 
 
-    <!-- =====================================
-         CONTEÚDO PRINCIPAL
-    ====================================== -->
+    <!-- ===========================
+         DASHBOARD
+    ============================ -->
 
     <main class="dashboard-principal">
 
 
-        <!-- =================================
-             SAUDAÇÃO
-        ================================== -->
+        <!-- SAUDAÇÃO -->
 
         <section class="saudacao">
 
-            <h2 id="saudacaoDashboard">
-                Olá! 👋
-            </h2>
+            <h2 id="saudacaoDashboard">Olá, David 👋</h2>
 
-            <p>
-                Aqui está o resumo do seu dia.
-            </p>
+            <p>Aqui está o resumo do seu dia.</p>
 
         </section>
 
 
-        <!-- =================================
-             RESUMO FINANCEIRO
-        ================================== -->
+        <!-- TÍTULO -->
 
         <section class="titulo-secao">
 
-            <h2>
-                💰 Resumo financeiro
-            </h2>
+            <h2>💰 Resumo financeiro</h2>
 
         </section>
 
+
+        <!-- RESUMO FINANCEIRO -->
 
         <section class="dashboard-resumo">
 
 
-            <!-- SALDO -->
-
             <div class="resumo-card saldo-card">
 
-                <span class="icone-resumo">
-                    💰
-                </span>
+                <span class="icone-resumo">💰</span>
 
-                <p>
-                    Saldo disponível
-                </p>
+                <p>Saldo disponível</p>
 
-                <strong id="dashSaldo">
-                    R$ 0,00
-                </strong>
+                <strong id="dashSaldo">R$ 0,00</strong>
 
             </div>
 
-
-            <!-- PATRIMÔNIO -->
 
             <div class="resumo-card patrimonio-card">
 
-                <span class="icone-resumo">
-                    🏦
-                </span>
+                <span class="icone-resumo">🏦</span>
 
-                <p>
-                    Patrimônio
-                </p>
+                <p>Patrimônio</p>
 
-                <strong id="dashPatrimonio">
-                    R$ 0,00
-                </strong>
+                <strong id="dashPatrimonio">R$ 0,00</strong>
 
             </div>
 
 
-            <!-- ENTRADAS -->
-
             <div class="resumo-card">
 
-                <span class="icone-resumo">
-                    📥
-                </span>
+                <span class="icone-resumo">📥</span>
 
-                <p>
-                    Entradas
-                </p>
+                <p>Entradas</p>
 
-                <strong id="dashEntradas">
-                    R$ 0,00
-                </strong>
+                <strong id="dashEntradas">R$ 0,00</strong>
 
             </div>
 
 
-            <!-- DESPESAS -->
-
             <div class="resumo-card">
 
-                <span class="icone-resumo">
-                    📤
-                </span>
+                <span class="icone-resumo">📤</span>
 
-                <p>
-                    Despesas
-                </p>
+                <p>Despesas</p>
 
-                <strong id="dashDespesas">
-                    R$ 0,00
-                </strong>
+                <strong id="dashDespesas">R$ 0,00</strong>
 
             </div>
 
 
-            <!-- INVESTIMENTOS -->
-
             <div class="resumo-card">
 
-                <span class="icone-resumo">
-                    📈
-                </span>
+                <span class="icone-resumo">📈</span>
 
-                <p>
-                    Investimentos
-                </p>
+                <p>Investimentos</p>
 
-                <strong id="dashInvestimentos">
-                    R$ 0,00
-                </strong>
+                <strong id="dashInvestimentos">R$ 0,00</strong>
 
             </div>
 
         </section>
 
 
-        <!-- =================================
-             RESUMO DO MÊS
-        ================================== -->
+        <!-- RESUMO DO MÊS -->
 
         <section class="resumo-mes">
 
@@ -226,13 +138,9 @@
 
                 <div>
 
-                    <h2>
-                        📊 Este mês
-                    </h2>
+                    <h2>📊 Este mês</h2>
 
-                    <p id="mesAtual">
-                        Resumo financeiro
-                    </p>
+                    <p id="mesAtual">Resumo financeiro</p>
 
                 </div>
 
@@ -244,89 +152,66 @@
 
                 <div class="mes-item">
 
-                    <span>
-                        Entradas
-                    </span>
+                    <span>Entradas</span>
 
-                    <strong id="mesEntradas">
-                        R$ 0,00
-                    </strong>
+                    <strong id="mesEntradas">R$ 0,00</strong>
 
                 </div>
 
 
                 <div class="mes-item">
 
-                    <span>
-                        Despesas
-                    </span>
+                    <span>Despesas</span>
 
-                    <strong id="mesDespesas">
-                        R$ 0,00
-                    </strong>
+                    <strong id="mesDespesas">R$ 0,00</strong>
 
                 </div>
 
 
                 <div class="mes-item">
 
-                    <span>
-                        Investimentos
-                    </span>
+                    <span>Investimentos</span>
 
-                    <strong id="mesInvestimentos">
-                        R$ 0,00
-                    </strong>
+                    <strong id="mesInvestimentos">R$ 0,00</strong>
 
                 </div>
 
 
                 <div class="mes-item">
 
-                    <span>
-                        Resultado
-                    </span>
+                    <span>Resultado</span>
 
-                    <strong id="mesResultado">
-                        R$ 0,00
-                    </strong>
+                    <strong id="mesResultado">R$ 0,00</strong>
 
                 </div>
+
 
             </div>
 
         </section>
 
 
-        <!-- =================================
+
+                <!-- ===========================
              ORGANIZAÇÃO
-        ================================== -->
+        ============================ -->
 
         <section class="titulo-secao">
 
-            <h2>
-                📅 Organização
-            </h2>
+            <h2>📅 Organização</h2>
 
         </section>
 
-
         <section class="organizacao-grid">
 
-
-            <!-- AGENDA -->
-
+            <!-- Agenda -->
             <div class="informacao-card">
 
-                <div class="informacao-icone">
-                    🗓️
-                </div>
+                <div class="informacao-icone">🗓️</div>
 
                 <div>
 
-                    <p>
-                        Próximo compromisso
-                    </p>
+                    <p>Próximo compromisso</p>
 
                     <strong id="dashAgenda">
                         Nenhum compromisso
@@ -336,47 +221,31 @@
 
             </div>
 
-
-            <!-- TAREFAS -->
-
+            <!-- Tarefas -->
             <div class="informacao-card">
 
-                <div class="informacao-icone">
-                    ✅
-                </div>
+                <div class="informacao-icone">✅</div>
 
                 <div>
 
-                    <p>
-                        Tarefas pendentes
-                    </p>
+                    <p>Tarefas pendentes</p>
 
-                    <strong id="dashTarefas">
-                        0
-                    </strong>
+                    <strong id="dashTarefas">0</strong>
 
                 </div>
 
             </div>
 
-
-            <!-- COMPRAS -->
-
+            <!-- Compras -->
             <div class="informacao-card">
 
-                <div class="informacao-icone">
-                    🛒
-                </div>
+                <div class="informacao-icone">🛒</div>
 
                 <div>
 
-                    <p>
-                        Compras pendentes
-                    </p>
+                    <p>Compras pendentes</p>
 
-                    <strong id="dashCompras">
-                        0
-                    </strong>
+                    <strong id="dashCompras">0</strong>
 
                 </div>
 
@@ -385,209 +254,108 @@
         </section>
 
 
-        <!-- =================================
+        <!-- ===========================
              ACESSO RÁPIDO
-        ================================== -->
+        ============================ -->
 
         <section class="titulo-secao">
 
-            <h2>
-                ⚡ Acesso rápido
-            </h2>
+            <h2>⚡ Acesso rápido</h2>
 
         </section>
-
 
         <section class="dashboard">
 
+            <div class="card" data-pagina="agenda.html">
 
-            <!-- AGENDA -->
+                <span>🗓️</span>
 
-            <div
-                class="card"
-                data-pagina="agenda.html"
-            >
+                <h3>Agenda</h3>
 
-                <span>
-                    🗓️
-                </span>
-
-                <h3>
-                    Agenda
-                </h3>
-
-                <p>
-                    Seus compromissos
-                </p>
+                <p>Seus compromissos</p>
 
             </div>
 
+            <div class="card" data-pagina="tarefas.html">
 
-            <!-- TAREFAS -->
+                <span>✅</span>
 
-            <div
-                class="card"
-                data-pagina="tarefas.html"
-            >
+                <h3>Tarefas</h3>
 
-                <span>
-                    ✅
-                </span>
-
-                <h3>
-                    Tarefas
-                </h3>
-
-                <p>
-                    Organize seu dia
-                </p>
+                <p>Organize seu dia</p>
 
             </div>
 
+            <div class="card" data-pagina="financas.html">
 
-            <!-- FINANÇAS -->
+                <span>💰</span>
 
-            <div
-                class="card"
-                data-pagina="financas.html"
-            >
+                <h3>Finanças</h3>
 
-                <span>
-                    💰
-                </span>
-
-                <h3>
-                    Finanças
-                </h3>
-
-                <p>
-                    Controle seu dinheiro
-                </p>
+                <p>Controle seu dinheiro</p>
 
             </div>
 
+            <div class="card" data-pagina="investimentos.html">
 
-            <!-- INVESTIMENTOS -->
+                <span>📈</span>
 
-            <div
-                class="card"
-                data-pagina="investimentos.html"
-            >
+                <h3>Investimentos</h3>
 
-                <span>
-                    📈
-                </span>
-
-                <h3>
-                    Investimentos
-                </h3>
-
-                <p>
-                    Acompanhe seus investimentos
-                </p>
+                <p>Acompanhe seus investimentos</p>
 
             </div>
 
+            <div class="card" data-pagina="patrimonio.html">
 
-            <!-- PATRIMÔNIO -->
+                <span>🏦</span>
 
-            <div
-                class="card"
-                data-pagina="patrimonio.html"
-            >
+                <h3>Patrimônio</h3>
 
-                <span>
-                    🏦
-                </span>
-
-                <h3>
-                    Patrimônio
-                </h3>
-
-                <p>
-                    Acompanhe seu patrimônio
-                </p>
+                <p>Seu patrimônio atualizado</p>
 
             </div>
 
+            <div class="card" data-pagina="treino.html">
 
-            <!-- TREINO -->
+                <span>🏋️</span>
 
-            <div
-                class="card"
-                data-pagina="treino.html"
-            >
+                <h3>Treino</h3>
 
-                <span>
-                    🏋️
-                </span>
-
-                <h3>
-                    Treino
-                </h3>
-
-                <p>
-                    Seu treino de hoje
-                </p>
+                <p>Treino do dia</p>
 
             </div>
 
+            <div class="card" data-pagina="alimentacao.html">
 
-            <!-- ALIMENTAÇÃO -->
+                <span>🍽️</span>
 
-            <div
-                class="card"
-                data-pagina="alimentacao.html"
-            >
+                <h3>Alimentação</h3>
 
-                <span>
-                    🍽️
-                </span>
-
-                <h3>
-                    Alimentação
-                </h3>
-
-                <p>
-                    Planejamento alimentar
-                </p>
+                <p>Plano alimentar</p>
 
             </div>
 
+            <div class="card" data-pagina="compras.html">
 
-            <!-- COMPRAS -->
+                <span>🛒</span>
 
-            <div
-                class="card"
-                data-pagina="compras.html"
-            >
+                <h3>Compras</h3>
 
-                <span>
-                    🛒
-                </span>
-
-                <h3>
-                    Compras
-                </h3>
-
-                <p>
-                    Sua lista de compras
-                </p>
+                <p>Lista de compras</p>
 
             </div>
 
         </section>
 
 
-        <!-- =================================
+        <!-- ===========================
              LEMBRETES
-        ================================== -->
+        ============================ -->
 
         <section class="lembretes">
 
-            <h2>
-                🔔 Lembretes
-            </h2>
+            <h2>🔔 Lembretes</h2>
 
             <div id="listaLembretes">
 
@@ -600,87 +368,71 @@
         </section>
 
 
-        <!-- =================================
-             BOTÃO DA YARPUAL
-        ================================== -->
+        <!-- ===========================
+             BOTÃO DA IA
+        ============================ -->
 
-        <button
-            class="botao-ia"
-            id="abrirchat"
-        >
+        <button class="botao-ia" id="abrirchat">
+
             🤖 Conversar com a Yarpual
-        </button>
 
+        </button>
 
     </main>
 
 
-    <!-- =====================================
+    <!-- ===========================
          MENU INFERIOR
-    ====================================== -->
+    ============================ -->
 
     <nav class="menu-inferior">
 
-
-        <a href="index.html">
+        <a href="index.html" class="ativo">
 
             🏠
 
-            <span>
-                Início
-            </span>
+            <span>Início</span>
 
         </a>
-
 
         <a href="agenda.html">
 
             🗓️
 
-            <span>
-                Agenda
-            </span>
+            <span>Agenda</span>
 
         </a>
-
 
         <a href="tarefas.html">
 
             ✅
 
-            <span>
-                Tarefas
-            </span>
+            <span>Tarefas</span>
 
         </a>
-
 
         <a href="financas.html">
 
             💰
 
-            <span>
-                Finanças
-            </span>
+            <span>Finanças</span>
 
         </a>
-
 
         <a href="perfil.html">
 
             👤
 
-            <span>
-                Perfil
-            </span>
+            <span>Perfil</span>
 
         </a>
-
 
     </nav>
 
 
-    <!-- =====================================
+
+
+        <!-- =====================================
          CHAT DA YARPUAL
     ====================================== -->
 
@@ -689,6 +441,7 @@
         id="chatyarpual"
     >
 
+        <!-- CABEÇALHO DO CHAT -->
 
         <div class="chat-header">
 
@@ -696,12 +449,18 @@
                 🤖 Yarpual
             </h2>
 
-            <button id="fecharchat">
+            <button
+                id="fecharchat"
+                type="button"
+                aria-label="Fechar chat"
+            >
                 ❌
             </button>
 
         </div>
 
+
+        <!-- MENSAGENS -->
 
         <div
             class="chat-mensagens"
@@ -725,6 +484,10 @@
         </div>
 
 
+        <!-- =====================================
+             CAMPO DE MENSAGEM
+        ====================================== -->
+
         <div class="chat-input">
 
             <input
@@ -734,12 +497,31 @@
                 autocomplete="off"
             >
 
-            <button id="enviarMensagem">
+            <!-- BOTÃO DE VOZ -->
+
+            <button
+                id="botaoVoz"
+                type="button"
+                title="Falar com a Yarpual"
+                aria-label="Falar com a Yarpual"
+                class="btn-voz"
+            >
+                🎤
+            </button>
+
+            <!-- BOTÃO ENVIAR -->
+
+            <button
+                id="enviarMensagem"
+                type="button"
+                title="Enviar mensagem"
+                aria-label="Enviar mensagem"
+                class="btn-enviar"
+            >
                 ▶️
             </button>
 
         </div>
-
 
     </section>
 
@@ -763,31 +545,77 @@
 
         if ("serviceWorker" in navigator) {
 
-            window.addEventListener("load", () => {
+            window.addEventListener(
+                "load",
+                () => {
 
-                navigator.serviceWorker
-                    .register("./service-worker.js")
+                    navigator.serviceWorker
+                        .register("./service-worker.js")
 
-                    .then(() => {
+                        .then(() => {
 
-                        console.log(
-                            "Yarpual: Service Worker registrado com sucesso! 🚀"
-                        );
+                            console.log(
+                                "Yarpual: Service Worker registrado com sucesso! 🚀"
+                            );
 
-                    })
+                        })
 
-                    .catch(erro => {
+                        .catch((erro) => {
 
-                        console.error(
-                            "Yarpual: Erro ao registrar Service Worker:",
-                            erro
-                        );
+                            console.error(
+                                "Yarpual: Erro ao registrar Service Worker:",
+                                erro
+                            );
 
-                    });
+                        });
 
-            });
+                }
+            );
 
         }
+
+    </script>
+
+
+    <!-- =====================================
+         NAVEGAÇÃO DOS CARDS
+    ====================================== -->
+
+    <script>
+
+        document.addEventListener(
+            "DOMContentLoaded",
+            () => {
+
+                const cards =
+                    document.querySelectorAll(
+                        ".card[data-pagina]"
+                    );
+
+
+                cards.forEach((card) => {
+
+                    card.addEventListener(
+                        "click",
+                        () => {
+
+                            const pagina =
+                                card.dataset.pagina;
+
+                            if (pagina) {
+
+                                window.location.href =
+                                    pagina;
+
+                            }
+
+                        }
+                    );
+
+                });
+
+            }
+        );
 
     </script>
 

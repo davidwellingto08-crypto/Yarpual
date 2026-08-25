@@ -516,3 +516,65 @@ body {
         font-size: 9px;
     }
 }
+
+
+
+
+/* =====================================
+   BOTÃO DE VOZ - YARPUAL
+===================================== */
+
+.chat-input {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.chat-input input {
+    flex: 1 !important;
+    min-width: 0 !important;
+}
+
+#botaoVoz {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    width: 48px !important;
+    height: 48px !important;
+
+    min-width: 48px !important;
+    min-height: 48px !important;
+
+    flex-shrink: 0 !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    border: none !important;
+    border-radius: 12px !important;
+
+    background: #111827 !important;
+    color: white !important;
+
+    font-size: 22px !important;
+
+    cursor: pointer !important;
+}
+
+#enviarMensagem {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+
+    width: 48px !important;
+    height: 48px !important;
+
+    min-width: 48px !important;
+    min-height: 48px !important;
+
+    flex-shrink: 0 !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+}
